@@ -1,13 +1,15 @@
-import client from '#lib/api/index.js';
+import { stats } from '#lib/api/index.js';
 import type { PageLoad } from './$types';
+import { BACKEND_BASE_URL } from '$app/env/public';
 
 export const load: PageLoad = async ({ fetch }) => {
-	const stats = await client.GET('/stats', { fetch });
+  const result = await stats({ fetch, baseUrl: BACKEND_BASE_URL });
 
-	return {
-		serverStats: {
-			data: stats.data,
-			error: stats.error
-		}
-	};
+  console.log(result);
+  return {
+    serverStats: {
+      data: result.data,
+      error: result.error
+    }
+  };
 };
