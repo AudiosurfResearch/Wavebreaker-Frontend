@@ -26,3 +26,6 @@ vite.config.ts.timestamp-*
 storybook-static
 
 .eslintcache
+
+# Sentry Config File
+.env.sentry-build-plugin
