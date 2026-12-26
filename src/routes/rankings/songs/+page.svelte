@@ -105,7 +105,7 @@
 				{#each $rankings.songs as ranking, i}
 					<div class="flex flex-row items-center space-x-3 p-1 min-h-12">
 						<div class="font-semibold min-w-[2rem] text-center">
-							#{($pageQuery.page - 1) * 14 + (i + 1)}
+							#{($pageQuery.page - 1) * 20 + (i + 1)}
 						</div>
 						<a
 							href="/songs/{ranking.id}"
