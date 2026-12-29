@@ -25,6 +25,9 @@ export default defineConfig({
     tracing: {
       server: true,
     },
+    compilerOptions: {
+      experimental: {async: true}
+    }
   })],
   server: { allowedHosts: ['wavebreaker.local'] }
 });
